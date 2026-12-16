@@ -1,113 +1,245 @@
+# Decisiones del Proyecto
+
+Estado: Activo
+
 ---
 
-## `docs/decisiones.md`
+# Objetivo de este documento
 
-```markdown
-# Decisiones de diseño y arquitectura
+Este documento registra las decisiones relevantes adoptadas durante el diseño y evolución del proyecto.
 
-## Objetivo de la web
+No pretende sustituir a la especificación funcional.
 
-Crear una web corporativa moderna para Parafinas del Norte S.L. orientada a transmitir:
+La definición oficial del producto se encuentra en:
 
-- Experiencia
-- Calidad
-- Confianza
-- Capacidad de suministro
+```text
+docs/especificacion-funcional.md
+```
 
-## Posicionamiento
+---
 
-La empresa debe percibirse como un proveedor especializado en parafinas refinadas para aplicaciones industriales.
+# Diseño
 
-## Experiencia
+## Estilo visual seleccionado
 
-Se destaca:
+Se adopta un enfoque híbrido entre:
 
-- Más de 40 años de experiencia sectorial internacional.
-- Presencia en España desde 2017.
+- Corporativo moderno.
+- Industrial moderno.
 
-## Diseño
+### Motivo
 
-Se adopta un estilo:
+Transmitir:
 
-- Corporativo moderno
-- Industrial moderno
+- Confianza.
+- Profesionalidad.
+- Solidez.
+- Calidad.
+- Especialización.
 
-## Diseño descartado
+Sin parecer una startup tecnológica ni una empresa industrial anticuada.
 
-No utilizar:
+---
 
-- Fondos predominantemente negros.
-- Diseño oscuro.
-- Estética startup.
-- Hero basado en una vela gigante.
+# Diseño descartado
+
+Se descarta:
+
+- Fondo negro predominante.
+- Estética oscura.
+- Aspecto de startup.
 - Aspecto de catálogo técnico.
+- Hero basado en una vela gigante.
 
-## Colores
+### Motivo
 
-Paleta principal:
+La empresa debe percibirse como un proveedor industrial especializado de parafinas y no como una cerería o una empresa tecnológica.
 
-- Blanco
-- Gris claro
-- Gris medio
-- Gris oscuro para texto
+---
+
+# Identidad visual
+
+## Paleta cromática
+
+Se adopta una paleta inspirada en:
+
+- La llama del logotipo.
+- Los tonos de la parafina.
 
 Color de acento:
 
-- Amarillo cálido
-- Ámbar
-- Dorado suave
+- Ámbar.
+- Amarillo cálido.
+- Dorado suave.
 
-Inspirados en la llama del logotipo.
+### Motivo
 
-## Productos
+Crear una identidad visual coherente con el logotipo y alejada de los colores fríos o excesivamente tecnológicos.
 
-No destacar:
+---
 
-- Fully Refined Paraffin Wax 56-58°C
-- Fully Refined Paraffin Wax 58-60°C
+# Productos
 
-Tampoco:
+## Enfoque de comunicación
 
-- Tablas técnicas.
-- Fichas químicas.
-- Especificaciones complejas.
+No destacar referencias concretas de producto.
 
-## Sectores
+### Elementos descartados
 
-Sectores mostrados:
+- Fully Refined Paraffin Wax 56-58°C.
+- Fully Refined Paraffin Wax 58-60°C.
+- Tablas técnicas complejas.
+- Especificaciones químicas detalladas.
 
-- Velas y cererías
-- Industria química
-- Packaging
+### Motivo
 
-Sector prioritario:
+La web debe comunicar:
 
-- Velas y cererías
+- Experiencia.
+- Calidad.
+- Fiabilidad.
+- Capacidad de suministro.
 
-## Contacto
+No características técnicas específicas.
 
-Versión inicial:
+---
 
-- Solo email visible.
-- Sin formulario.
+# Sectores
 
-Posible evolución futura:
+## Sector prioritario
+
+Velas y cererías.
+
+### Restricción visual
+
+Las velas únicamente podrán aparecer como una aplicación de la parafina.
+
+No deberán convertirse en el elemento dominante de la identidad visual del sitio.
+
+### Motivo
+
+La empresa vende parafinas refinadas.
+
+La empresa no debe percibirse como fabricante de velas.
+
+---
+
+# Contacto
+
+## Versión inicial
+
+Mostrar únicamente:
+
+```text
+info@parafinasdelnorte.com
+```
+
+### Elementos descartados inicialmente
 
 - Formulario de contacto.
-- Sistema de generación de leads.
+- Teléfono visible.
+- Dirección visible.
 
-## Idiomas
+### Motivo
 
-- Español
-- Inglés
+Priorizar simplicidad, velocidad de implantación y facilidad de mantenimiento.
 
-Español como idioma principal.
+### Evolución futura prevista
 
-## Plataforma
+Posible incorporación de:
 
-- GitHub Pages
-- HTML
-- CSS
-- JavaScript
+- Formulario web.
+- Captación de leads.
+- Automatizaciones de contacto.
 
-Sin backend.
+---
+
+# Idiomas
+
+## Decisión adoptada
+
+Implementar:
+
+- Español.
+- Inglés.
+
+### Restricción
+
+No utilizar traducciones automáticas en producción.
+
+### Motivo
+
+Mantener una imagen profesional y coherente para clientes nacionales e internacionales.
+
+---
+
+# Plataforma tecnológica
+
+## Stack seleccionado
+
+- HTML.
+- CSS.
+- JavaScript.
+- GitHub Pages.
+
+### Motivo
+
+Simplicidad.
+
+Coste reducido.
+
+Facilidad de mantenimiento.
+
+Compatibilidad con alojamiento estático.
+
+---
+
+# Documentación
+
+## Modelo documental
+
+La documentación funcional se centraliza en:
+
+```text
+docs/especificacion-funcional.md
+```
+
+Este documento únicamente registra decisiones y criterios adoptados.
+
+### Motivo
+
+Evitar duplicidades y contradicciones entre documentos.
+
+---
+
+# Filosofía de desarrollo
+
+Ante varias soluciones técnicamente válidas:
+
+Elegir siempre la más sencilla, mantenible y comprensible.
+
+### Orden de prioridad
+
+1. Legibilidad.
+2. Mantenibilidad.
+3. Simplicidad.
+4. Escalabilidad.
+5. Rendimiento.
+
+---
+
+# Registro de cambios relevantes
+
+## v1.0
+
+- Definición inicial del proyecto.
+- Selección del estilo corporativo-industrial.
+- Definición de sectores.
+- Definición de SEO.
+
+## v1.1
+
+- Eliminación de la necesidad de prompt-maestro.md.
+- Consolidación de la documentación en especificacion-funcional.md.
+- Definición de criterios de ingeniería y mantenibilidad.
+- Definición del modelo documental definitivo.
