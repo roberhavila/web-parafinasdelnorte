@@ -58,3 +58,80 @@ h1,h2,h3,p,figure{margin-top:0}h1,h2,h3{color:var(--ink);line-height:1.16;letter
 }
 @media(max-width:420px){.brand img{max-width:130px}.header-inner{gap:8px}.language-switcher{gap:5px}.hero-stage{min-height:430px}.hero-visual{background-position:66% center}.hero-overlay{background:linear-gradient(90deg,rgb(255 255 255 / 95%),rgb(255 255 255 / 80%) 40%,rgb(255 255 255 / 16%) 100%)}.hero h1{font-size:clamp(2rem,9vw,2.55rem)}.credential{padding-right:9px;padding-left:15px}.credential span{font-size:.8rem}.reasons-grid{grid-template-columns:1fr;gap:23px}.feature-card{padding:28px 24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* AJUSTE HERO MOVIL V2
+ * Anadir al FINAL del styles.css existente.
+ * No altera escritorio, HTML, JS ni imagenes.
+ * Motivo: menos recorte, menos velo blanco y contenido mas alto.
+ */
+@media (max-width: 760px) {
+  .hero-stage {
+    min-height: clamp(315px, 82vw, 390px);
+    align-items: flex-start;
+  }
+
+  .hero-visual {
+    background-position: 61% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgb(255 255 255 / 82%) 0%,
+      rgb(255 255 255 / 65%) 32%,
+      rgb(255 255 255 / 20%) 68%,
+      rgb(255 255 255 / 0%) 100%
+    );
+  }
+
+  .hero-content {
+    padding-top: 35px;
+    padding-bottom: 28px;
+  }
+
+  .hero .eyebrow {
+    margin-bottom: 16px;
+    max-width: 315px;
+  }
+
+  .hero h1 {
+    max-width: 315px;
+    margin-bottom: 22px;
+    font-size: clamp(2rem, 7.7vw, 2.7rem);
+    line-height: 1.08;
+  }
+
+  .hero .button {
+    min-height: 48px;
+    padding: 11px 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-stage {
+    min-height: 322px;
+  }
+
+  .hero-visual {
+    background-position: 60% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgb(255 255 255 / 84%) 0%,
+      rgb(255 255 255 / 62%) 39%,
+      rgb(255 255 255 / 12%) 100%
+    );
+  }
+
+  .hero-content {
+    padding-top: 30px;
+    padding-bottom: 22px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.95rem, 8.2vw, 2.3rem);
+  }
+}
