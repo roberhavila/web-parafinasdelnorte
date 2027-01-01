@@ -27,7 +27,7 @@
     heroEyebrow: 'Experience · Quality · Trust',
     heroTitle: 'Refined paraffin wax for industrial applications',
     heroTitleMobile: 'Refined paraffin wax',
-    heroDescription: 'Over 40 years of international experience in the paraffin industry, serving businesses in Spain and across Europe.',
+    heroDescription: 'Over 40 years of international experience in the paraffin industry.',
     requestInfo: 'Request information',
     credentialExperience: 'Years of international industry experience',
     credentialSpain: 'Operating in Spain since',
