@@ -54,7 +54,8 @@
     reasonServiceTitle: 'Personal service', reasonServiceText: 'Direct communication to understand each company’s needs.',
     contactEyebrow: 'Contact', contactTitle: 'Need more information?',
     contactText: 'If you would like to discuss our supply options, please get in touch by email.',
-    sendEmail: 'Send an email'
+    sendEmail: 'Send an email',
+    legalNotice: 'Legal Notice'
   };
 
   function init() {
@@ -109,6 +110,14 @@
       document.querySelectorAll('[data-mailto="inquiry"]').forEach(link => {
         link.href = `mailto:${ADDRESS}?subject=${encodeURIComponent(languageLabels[language].inquirySubject)}`;
       });
+      // Actualiza el enlace al Aviso Legal según el idioma seleccionado.
+      const legalLink = document.getElementById('legal-notice-link');
+      if (legalLink) {
+        legalLink.href = language === 'en'
+        ? 'legal/aviso-legal-en.html'
+        : 'legal/aviso-legal.html';
+      }
+      
       toggleMenu(false);
     }
 

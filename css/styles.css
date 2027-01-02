@@ -135,3 +135,23 @@ h1,h2,h3,p,figure{margin-top:0}h1,h2,h3{color:var(--ink);line-height:1.16;letter
     font-size: clamp(1.95rem, 8.2vw, 2.3rem);
   }
 }
+
+/* Añadir al final de css/styles.css: footer con tres elementos, adaptable a móvil. */
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+.footer-inner a { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding-block: 28px;
+    text-align: center;
+  }
+  .footer-inner a { max-width: 100%; }
+}
