@@ -134,8 +134,12 @@
     });
     window.addEventListener('resize', () => { if (window.innerWidth > 760) toggleMenu(false); });
     languageButtons.forEach(button => button.addEventListener('click', () => selectLanguage(button.dataset.language)));
-    // Español por defecto; no empleamos cookies ni almacenamiento local.
-    selectLanguage('es');
+    
+    // Recupera el idioma indicado en la URL.
+    // Si no se especifica, utiliza español por defecto.
+    const urlParams = new URLSearchParams(window.location.search);
+    const requestedLanguage = urlParams.get('lang');
+    selectLanguage(requestedLanguage === 'en' ? 'en' : 'es');
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
